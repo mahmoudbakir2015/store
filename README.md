@@ -1,16 +1,20 @@
-# store
+# 🏷️ Store
 
-A new Flutter project.
+**Catalog** · **Categories** · **Product updates**
 
-## Getting Started
+Browse products by category and see how updates go back to the API. This Flutter project splits its product operations into separate services.
 
-This project is a starting point for a Flutter application.
+## Browse the catalog
 
-A few resources to get you started if this is your first Flutter project:
+- Browse all products and products per category
+- Add and update products through the API
+- Service classes per endpoint over http
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+## 🛠️ Try it locally
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+From the project root, try the commands below. Startup has not been tested for this README.
+
+```bash
+flutter pub get
+flutter run
+```
